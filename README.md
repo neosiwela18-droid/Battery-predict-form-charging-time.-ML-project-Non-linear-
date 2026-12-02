@@ -2,7 +2,12 @@
 
 This script implements a neural network model to predict battery charge percentage based on charging time using PyTorch.
 
-This demonstrates the relationship between the two variables. 
+<img width="624" height="236" alt="image" src="https://github.com/user-attachments/assets/f34e6f9a-8389-409b-bfce-b9e63711adc0" />
+
+
+---
+
+## This demonstrates the relationship between the two variables. 
 
 
 
